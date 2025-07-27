@@ -9,8 +9,6 @@ git clone https://github.com/belobradi/ObavestiMe.git
 cd ObavestiMe
 ```
 
-> Replace the URL with the actual project repository link.
-
 ---
 
 ## 💻 Setup with Visual Studio 2022
